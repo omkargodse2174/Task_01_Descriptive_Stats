@@ -1,0 +1,324 @@
+==============================================================================
+PANDAS DESCRIPTIVE STATISTICS
+2024 Facebook Political Ads dataset
+==============================================================================
+
+Source file   : data\fb_ads_president_scored_anon.csv
+Shape         : 246,745 rows x 49 columns (includes derived _lower/_upper/_midpoint columns)
+
+------------------------------------------------------------------------------
+COLUMN DTYPES (as inferred by pandas)
+------------------------------------------------------------------------------
+  page_id                                       str
+  page_name                                     str
+  ad_id                                         str
+  ad_creation_time                              str
+  ad_delivery_start_time                        str
+  ad_delivery_stop_time                         str
+  bylines                                       str
+  currency                                      str
+  estimated_audience_size                       str
+  impressions                                   str
+  spend                                         str
+  publisher_platforms                           str
+  illuminating_scored_message                   str
+  illuminating_mentions                         str
+  illuminating_scam                             int64
+  illuminating_election_integrity_Truth         int64
+  illuminating_msg_type_advocacy                int64
+  illuminating_msg_type_issue                   int64
+  illuminating_msg_type_attack                  int64
+  illuminating_msg_type_image                   int64
+  illuminating_msg_type_cta                     int64
+  illuminating_cta_subtype_engagement           int64
+  illuminating_cta_subtype_fundraising          int64
+  illuminating_cta_subtype_voting               int64
+  illuminating_topic_covid                      int64
+  illuminating_topic_economy                    int64
+  illuminating_topic_education                  int64
+  illuminating_topic_environment                int64
+  illuminating_topic_foreign_policy             int64
+  illuminating_topic_governance                 int64
+  illuminating_topic_health                     int64
+  illuminating_topic_immigration                int64
+  illuminating_topic_lgbtq_issues               int64
+  illuminating_topic_military                   int64
+  illuminating_topic_race_and_ethnicity         int64
+  illuminating_topic_safety                     int64
+  illuminating_topic_social_and_cultural        int64
+  illuminating_topic_technology_and_privacy     int64
+  illuminating_topic_womens_issue               int64
+  illuminating_incivility                       int64
+  spend_lower                                   float64
+  spend_upper                                   float64
+  spend_midpoint                                float64
+  impressions_lower                             float64
+  impressions_upper                             float64
+  impressions_midpoint                          float64
+  estimated_audience_size_lower                 float64
+  estimated_audience_size_upper                 float64
+  estimated_audience_size_midpoint              float64
+
+------------------------------------------------------------------------------
+DataFrame.info()
+------------------------------------------------------------------------------
+<class 'pandas.DataFrame'>
+RangeIndex: 246745 entries, 0 to 246744
+Data columns (total 49 columns):
+ #   Column                                     Non-Null Count   Dtype  
+---  ------                                     --------------   -----  
+ 0   page_id                                    246745 non-null  str    
+ 1   page_name                                  246745 non-null  str    
+ 2   ad_id                                      246745 non-null  str    
+ 3   ad_creation_time                           246745 non-null  str    
+ 4   ad_delivery_start_time                     246745 non-null  str    
+ 5   ad_delivery_stop_time                      244586 non-null  str    
+ 6   bylines                                    245736 non-null  str    
+ 7   currency                                   246745 non-null  str    
+ 8   estimated_audience_size                    246166 non-null  str    
+ 9   impressions                                246745 non-null  str    
+ 10  spend                                      246745 non-null  str    
+ 11  publisher_platforms                        246745 non-null  str    
+ 12  illuminating_scored_message                246745 non-null  str    
+ 13  illuminating_mentions                      246745 non-null  str    
+ 14  illuminating_scam                          246745 non-null  int64  
+ 15  illuminating_election_integrity_Truth      246745 non-null  int64  
+ 16  illuminating_msg_type_advocacy             246745 non-null  int64  
+ 17  illuminating_msg_type_issue                246745 non-null  int64  
+ 18  illuminating_msg_type_attack               246745 non-null  int64  
+ 19  illuminating_msg_type_image                246745 non-null  int64  
+ 20  illuminating_msg_type_cta                  246745 non-null  int64  
+ 21  illuminating_cta_subtype_engagement        246745 non-null  int64  
+ 22  illuminating_cta_subtype_fundraising       246745 non-null  int64  
+ 23  illuminating_cta_subtype_voting            246745 non-null  int64  
+ 24  illuminating_topic_covid                   246745 non-null  int64  
+ 25  illuminating_topic_economy                 246745 non-null  int64  
+ 26  illuminating_topic_education               246745 non-null  int64  
+ 27  illuminating_topic_environment             246745 non-null  int64  
+ 28  illuminating_topic_foreign_policy          246745 non-null  int64  
+ 29  illuminating_topic_governance              246745 non-null  int64  
+ 30  illuminating_topic_health                  246745 non-null  int64  
+ 31  illuminating_topic_immigration             246745 non-null  int64  
+ 32  illuminating_topic_lgbtq_issues            246745 non-null  int64  
+ 33  illuminating_topic_military                246745 non-null  int64  
+ 34  illuminating_topic_race_and_ethnicity      246745 non-null  int64  
+ 35  illuminating_topic_safety                  246745 non-null  int64  
+ 36  illuminating_topic_social_and_cultural     246745 non-null  int64  
+ 37  illuminating_topic_technology_and_privacy  246745 non-null  int64  
+ 38  illuminating_topic_womens_issue            246745 non-null  int64  
+ 39  illuminating_incivility                    246745 non-null  int64  
+ 40  spend_lower                                246745 non-null  float64
+ 41  spend_upper                                246745 non-null  float64
+ 42  spend_midpoint                             246745 non-null  float64
+ 43  impressions_lower                          246745 non-null  float64
+ 44  impressions_upper                          244479 non-null  float64
+ 45  impressions_midpoint                       246745 non-null  float64
+ 46  estimated_audience_size_lower              246166 non-null  float64
+ 47  estimated_audience_size_upper              146020 non-null  float64
+ 48  estimated_audience_size_midpoint           246166 non-null  float64
+dtypes: float64(9), int64(26), str(14)
+memory usage: 92.2 MB
+
+------------------------------------------------------------------------------
+MISSING VALUES PER COLUMN (count and percent)
+------------------------------------------------------------------------------
+  ad_delivery_stop_time                            2,159  ( 0.87%)
+  bylines                                          1,009  ( 0.41%)
+  estimated_audience_size                            579  ( 0.23%)
+  impressions_upper                                2,266  ( 0.92%)
+  estimated_audience_size_lower                      579  ( 0.23%)
+  estimated_audience_size_upper                  100,725  (40.82%)
+  estimated_audience_size_midpoint                   579  ( 0.23%)
+
+==============================================================================
+NUMERIC SUMMARY  --  DataFrame.describe()
+==============================================================================
+                                                 count         mean          std        min         25%          50%            75%            max
+illuminating_scam                         246,745.0000       0.0716       0.2579     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_election_integrity_Truth     246,745.0000       0.0501       0.2181     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_msg_type_advocacy            246,745.0000       0.5486       0.4976     0.0000      0.0000       1.0000         1.0000         1.0000
+illuminating_msg_type_issue               246,745.0000       0.3816       0.4858     0.0000      0.0000       0.0000         1.0000         1.0000
+illuminating_msg_type_attack              246,745.0000       0.2719       0.4449     0.0000      0.0000       0.0000         1.0000         1.0000
+illuminating_msg_type_image               246,745.0000       0.2227       0.4161     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_msg_type_cta                 246,745.0000       0.5728       0.4947     0.0000      0.0000       1.0000         1.0000         1.0000
+illuminating_cta_subtype_engagement       246,745.0000       0.1249       0.3306     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_cta_subtype_fundraising      246,745.0000       0.2285       0.4199     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_cta_subtype_voting           246,745.0000       0.1438       0.3509     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_topic_covid                  246,745.0000       0.0249       0.1557     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_topic_economy                246,745.0000       0.1221       0.3274     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_topic_education              246,745.0000       0.0143       0.1188     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_topic_environment            246,745.0000       0.0212       0.1442     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_topic_foreign_policy         246,745.0000       0.0053       0.0724     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_topic_governance             246,745.0000       0.0256       0.1581     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_topic_health                 246,745.0000       0.1092       0.3119     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_topic_immigration            246,745.0000       0.0336       0.1801     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_topic_lgbtq_issues           246,745.0000       0.0032       0.0567     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_topic_military               246,745.0000       0.0022       0.0466     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_topic_race_and_ethnicity     246,745.0000       0.0124       0.1108     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_topic_safety                 246,745.0000       0.0337       0.1805     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_topic_social_and_cultural    246,745.0000       0.1058       0.3076     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_topic_technology_and_privacy 246,745.0000       0.0012       0.0340     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_topic_womens_issue           246,745.0000       0.0809       0.2727     0.0000      0.0000       0.0000         0.0000         1.0000
+illuminating_incivility                   246,745.0000       0.1875       0.3903     0.0000      0.0000       0.0000         0.0000         1.0000
+spend_lower                               246,745.0000     921.9518   4,563.3767     0.0000      0.0000       0.0000       400.0000   450,000.0000
+spend_upper                               246,745.0000   1,201.6311   5,428.0196    99.0000     99.0000      99.0000       499.0000   499,999.0000
+spend_midpoint                            246,745.0000   1,061.7914   4,992.5607    49.5000     49.5000      49.5000       449.5000   474,999.5000
+impressions_lower                         246,745.0000  42,441.9907 131,841.7398     0.0000      0.0000   3,000.0000    20,000.0000 1,000,000.0000
+impressions_upper                         244,479.0000  39,945.3226 108,952.2737   999.0000    999.0000   3,999.0000    24,999.0000   999,999.0000
+impressions_midpoint                      246,745.0000  45,602.0214 136,790.7379   499.5000    499.5000   3,499.5000    22,499.5000 1,000,000.0000
+estimated_audience_size_lower             246,166.0000 480,610.4954 447,305.7199   100.0000 50,001.0000 100,001.0000 1,000,001.0000 1,000,001.0000
+estimated_audience_size_upper             146,020.0000 384,556.4649 326,817.7862 1,000.0000 50,000.0000 500,000.0000   500,000.0000 1,000,000.0000
+estimated_audience_size_midpoint          246,166.0000 557,771.9879 409,455.7767   550.0000 75,000.5000 300,000.5000 1,000,001.0000 1,000,001.0000
+
+==============================================================================
+NON-NUMERIC SUMMARY  --  describe(include='object')
+==============================================================================
+                              count  unique                                                               top    freq
+page_id                      246745    4475                                               page_id_24413227922   55503
+page_name                    246745    4546                                                     Kamala Harris   55503
+ad_id                        246745  246745  0ddb025b8544e2d58e6977ad417e742a52522b3e1fc1c9d9b61c57148f8d72fc       1
+ad_creation_time             246745     547                                                        2024-10-27    8619
+ad_delivery_start_time       246745     558                                                        2024-10-28   10089
+ad_delivery_stop_time        244586     433                                                        2024-11-05   14222
+bylines                      245736    3790                                              HARRIS FOR PRESIDENT   49788
+currency                     246745      18                                                               USD  246599
+estimated_audience_size      246166       8                                        {'lower_bound': '1000001'}  100146
+impressions                  246745      39                        {'lower_bound': '0', 'upper_bound': '999'}   80822
+spend                        246745      44                         {'lower_bound': '0', 'upper_bound': '99'}  135950
+publisher_platforms          246745       9                                         ['facebook', 'instagram']  214434
+illuminating_scored_message  246745   37338  9b2d5b4678781e53038e91ea5324530a03f27dc1d0e5f6c9bc9d493a23be9de0    3046
+illuminating_mentions        246745     278                                                                []   73205
+
+==============================================================================
+CATEGORICAL DETAIL  --  nunique() and top 5 value_counts()
+==============================================================================
+
+[page_id]
+  nunique : 4,475
+  top 5   :
+        55,503  page_id_24413227922
+        23,988  page_id_153080620724
+        14,822  page_id_7860876103
+        10,461  page_id_255594894306221
+         9,851  page_id_167251659804799
+
+[page_name]
+  nunique : 4,546
+  top 5   :
+        55,503  Kamala Harris
+        23,988  Donald J. Trump
+        14,822  Joe Biden
+        10,461  The Daily Scroll
+         7,564  Kamala HQ
+
+[ad_id]
+  nunique : 246,745
+  top 5   :
+             1  0ddb025b8544e2d58e6977ad417e742a52522b3e1fc1c9d...
+             1  86229868e6bde3661724fe02da93504bb4fb5da8c2550d7...
+             1  07b5aefc27e872e971f793e49aac38496fa62e484f3928e...
+             1  c62978153c04116d88ead49379916855f2cb58bf788631f...
+             1  785e91ef18a5794565af03a6df4e7077fe1d915bfb34025...
+
+[ad_creation_time]
+  nunique : 547
+  top 5   :
+         8,619  2024-10-27
+         7,356  2024-10-28
+         6,414  2024-10-26
+         5,021  2024-10-23
+         4,769  2024-10-25
+
+[ad_delivery_start_time]
+  nunique : 558
+  top 5   :
+        10,089  2024-10-28
+         7,290  2024-10-27
+         6,793  2024-10-26
+         5,311  2024-10-25
+         4,598  2024-10-23
+
+[ad_delivery_stop_time]
+  nunique : 433
+  top 5   :
+        14,222  2024-11-05
+         5,169  2024-10-27
+         4,282  2024-10-26
+         3,793  2024-10-29
+         3,447  2024-10-28
+
+[bylines]
+  nunique : 3,790
+  top 5   :
+        49,788  HARRIS FOR PRESIDENT
+        32,612  HARRIS VICTORY FUND
+        15,539  BIDEN VICTORY FUND
+        15,112  DONALD J. TRUMP FOR PRESIDENT 2024, INC.
+         7,279  Trump National Committee JFC
+
+[currency]
+  nunique : 18
+  top 5   :
+       246,599  USD
+            63  INR
+            17  GBP
+            11  EUR
+             8  PKR
+
+[estimated_audience_size]
+  nunique : 8
+  top 5   :
+       100,146  {'lower_bound': '1000001'}
+        63,129  {'lower_bound': '100001', 'upper_bound': '500000'}
+        28,953  {'lower_bound': '10001', 'upper_bound': '50000'}
+        21,144  {'lower_bound': '500001', 'upper_bound': '10000...
+        19,089  {'lower_bound': '50001', 'upper_bound': '100000'}
+
+[impressions]
+  nunique : 39
+  top 5   :
+        80,822  {'lower_bound': '0', 'upper_bound': '999'}
+        21,780  {'lower_bound': '1000', 'upper_bound': '1999'}
+        13,956  {'lower_bound': '2000', 'upper_bound': '2999'}
+        13,672  {'lower_bound': '10000', 'upper_bound': '14999'}
+         9,940  {'lower_bound': '3000', 'upper_bound': '3999'}
+
+[spend]
+  nunique : 44
+  top 5   :
+       135,950  {'lower_bound': '0', 'upper_bound': '99'}
+        24,593  {'lower_bound': '100', 'upper_bound': '199'}
+        13,797  {'lower_bound': '200', 'upper_bound': '299'}
+         9,095  {'lower_bound': '300', 'upper_bound': '399'}
+         8,911  {'lower_bound': '1000', 'upper_bound': '1499'}
+
+[publisher_platforms]
+  nunique : 9
+  top 5   :
+       214,434  ['facebook', 'instagram']
+        23,259  ['facebook']
+         8,395  ['instagram']
+           459  ['facebook', 'instagram', 'audience_network', '...
+            79  ['facebook', 'instagram', 'audience_network']
+
+[illuminating_scored_message]
+  nunique : 37,338
+  top 5   :
+         3,046  9b2d5b4678781e53038e91ea5324530a03f27dc1d0e5f6c...
+         2,926  9B2D5B4678781E53038E91EA5324530A03F27DC1D0E5F6C...
+           947  82459467ad44f717f2089911f5210cce1ff025dc0cee03b...
+           940  82459467AD44F717F2089911F5210CCE1FF025DC0CEE03B...
+           683  3b1d236346df93fd259a23d523f6deeed9b9939158b6f34...
+
+[illuminating_mentions]
+  nunique : 278
+  top 5   :
+        73,205  []
+        53,182  ['Donald Trump']
+        31,019  ['Kamala Harris']
+        14,580  ['President Trump']
+        14,059  ['Joe Biden']
+
+==============================================================================
+END OF REPORT
+==============================================================================

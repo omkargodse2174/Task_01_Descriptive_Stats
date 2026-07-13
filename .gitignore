@@ -1,0 +1,14 @@
+# Do NOT commit the dataset (per task instructions)
+data/
+*.csv
+fb_ads_president_scored_anon.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store

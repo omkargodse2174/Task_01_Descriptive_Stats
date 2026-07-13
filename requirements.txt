@@ -1,0 +1,5 @@
+# Dependencies for pandas_stats.py and visualize.py
+# pure_python_stats.py uses only the standard library and needs nothing here.
+
+pandas>=2.0
+matplotlib>=3.7

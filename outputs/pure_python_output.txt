@@ -1,0 +1,518 @@
+==============================================================================
+PURE PYTHON DESCRIPTIVE STATISTICS
+2024 Facebook Political Ads dataset
+==============================================================================
+
+Source file      : data\fb_ads_president_scored_anon.csv
+Total rows       : 246,745
+Total columns    : 49  (includes derived _lower/_upper/_midpoint columns)
+
+------------------------------------------------------------------------------
+MISSING VALUES PER COLUMN
+------------------------------------------------------------------------------
+  ad_delivery_stop_time                            2,159  ( 0.87%)
+  bylines                                          1,009  ( 0.41%)
+  estimated_audience_size                            579  ( 0.23%)
+  impressions_upper                                2,266  ( 0.92%)
+  estimated_audience_size_lower                      579  ( 0.23%)
+  estimated_audience_size_upper                  100,725  (40.82%)
+  estimated_audience_size_midpoint                   579  ( 0.23%)
+
+------------------------------------------------------------------------------
+INFERRED COLUMN TYPES
+------------------------------------------------------------------------------
+  page_id                                       categorical
+  page_name                                     categorical
+  ad_id                                         categorical
+  ad_creation_time                              categorical
+  ad_delivery_start_time                        categorical
+  ad_delivery_stop_time                         categorical
+  bylines                                       categorical
+  currency                                      categorical
+  estimated_audience_size                       categorical
+  impressions                                   categorical
+  spend                                         categorical
+  publisher_platforms                           categorical
+  illuminating_scored_message                   categorical
+  illuminating_mentions                         categorical
+  illuminating_scam                             numeric
+  illuminating_election_integrity_Truth         numeric
+  illuminating_msg_type_advocacy                numeric
+  illuminating_msg_type_issue                   numeric
+  illuminating_msg_type_attack                  numeric
+  illuminating_msg_type_image                   numeric
+  illuminating_msg_type_cta                     numeric
+  illuminating_cta_subtype_engagement           numeric
+  illuminating_cta_subtype_fundraising          numeric
+  illuminating_cta_subtype_voting               numeric
+  illuminating_topic_covid                      numeric
+  illuminating_topic_economy                    numeric
+  illuminating_topic_education                  numeric
+  illuminating_topic_environment                numeric
+  illuminating_topic_foreign_policy             numeric
+  illuminating_topic_governance                 numeric
+  illuminating_topic_health                     numeric
+  illuminating_topic_immigration                numeric
+  illuminating_topic_lgbtq_issues               numeric
+  illuminating_topic_military                   numeric
+  illuminating_topic_race_and_ethnicity         numeric
+  illuminating_topic_safety                     numeric
+  illuminating_topic_social_and_cultural        numeric
+  illuminating_topic_technology_and_privacy     numeric
+  illuminating_topic_womens_issue               numeric
+  illuminating_incivility                       numeric
+  spend_lower                                   numeric
+  spend_upper                                   numeric
+  spend_midpoint                                numeric
+  impressions_lower                             numeric
+  impressions_upper                             numeric
+  impressions_midpoint                          numeric
+  estimated_audience_size_lower                 numeric
+  estimated_audience_size_upper                 numeric
+  estimated_audience_size_midpoint              numeric
+
+==============================================================================
+NUMERIC COLUMN STATISTICS
+==============================================================================
+
+[illuminating_scam]
+  count  : 246,745
+  mean   : 0.0716
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.2579
+  median : 0.0000
+
+[illuminating_election_integrity_Truth]
+  count  : 246,745
+  mean   : 0.0501
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.2181
+  median : 0.0000
+
+[illuminating_msg_type_advocacy]
+  count  : 246,745
+  mean   : 0.5486
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.4976
+  median : 1.0000
+
+[illuminating_msg_type_issue]
+  count  : 246,745
+  mean   : 0.3816
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.4858
+  median : 0.0000
+
+[illuminating_msg_type_attack]
+  count  : 246,745
+  mean   : 0.2719
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.4449
+  median : 0.0000
+
+[illuminating_msg_type_image]
+  count  : 246,745
+  mean   : 0.2227
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.4161
+  median : 0.0000
+
+[illuminating_msg_type_cta]
+  count  : 246,745
+  mean   : 0.5728
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.4947
+  median : 1.0000
+
+[illuminating_cta_subtype_engagement]
+  count  : 246,745
+  mean   : 0.1249
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.3306
+  median : 0.0000
+
+[illuminating_cta_subtype_fundraising]
+  count  : 246,745
+  mean   : 0.2285
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.4199
+  median : 0.0000
+
+[illuminating_cta_subtype_voting]
+  count  : 246,745
+  mean   : 0.1438
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.3509
+  median : 0.0000
+
+[illuminating_topic_covid]
+  count  : 246,745
+  mean   : 0.0249
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.1557
+  median : 0.0000
+
+[illuminating_topic_economy]
+  count  : 246,745
+  mean   : 0.1221
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.3274
+  median : 0.0000
+
+[illuminating_topic_education]
+  count  : 246,745
+  mean   : 0.0143
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.1188
+  median : 0.0000
+
+[illuminating_topic_environment]
+  count  : 246,745
+  mean   : 0.0212
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.1442
+  median : 0.0000
+
+[illuminating_topic_foreign_policy]
+  count  : 246,745
+  mean   : 0.0053
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.0724
+  median : 0.0000
+
+[illuminating_topic_governance]
+  count  : 246,745
+  mean   : 0.0256
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.1581
+  median : 0.0000
+
+[illuminating_topic_health]
+  count  : 246,745
+  mean   : 0.1092
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.3119
+  median : 0.0000
+
+[illuminating_topic_immigration]
+  count  : 246,745
+  mean   : 0.0336
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.1801
+  median : 0.0000
+
+[illuminating_topic_lgbtq_issues]
+  count  : 246,745
+  mean   : 0.0032
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.0567
+  median : 0.0000
+
+[illuminating_topic_military]
+  count  : 246,745
+  mean   : 0.0022
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.0466
+  median : 0.0000
+
+[illuminating_topic_race_and_ethnicity]
+  count  : 246,745
+  mean   : 0.0124
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.1108
+  median : 0.0000
+
+[illuminating_topic_safety]
+  count  : 246,745
+  mean   : 0.0337
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.1805
+  median : 0.0000
+
+[illuminating_topic_social_and_cultural]
+  count  : 246,745
+  mean   : 0.1058
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.3076
+  median : 0.0000
+
+[illuminating_topic_technology_and_privacy]
+  count  : 246,745
+  mean   : 0.0012
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.0340
+  median : 0.0000
+
+[illuminating_topic_womens_issue]
+  count  : 246,745
+  mean   : 0.0809
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.2727
+  median : 0.0000
+
+[illuminating_incivility]
+  count  : 246,745
+  mean   : 0.1875
+  min    : 0.0000
+  max    : 1.0000
+  std    : 0.3903
+  median : 0.0000
+
+[spend_lower]
+  count  : 246,745
+  mean   : 921.9518
+  min    : 0.0000
+  max    : 450,000.0000
+  std    : 4,563.3767
+  median : 0.0000
+
+[spend_upper]
+  count  : 246,745
+  mean   : 1,201.6311
+  min    : 99.0000
+  max    : 499,999.0000
+  std    : 5,428.0196
+  median : 99.0000
+
+[spend_midpoint]
+  count  : 246,745
+  mean   : 1,061.7914
+  min    : 49.5000
+  max    : 474,999.5000
+  std    : 4,992.5607
+  median : 49.5000
+
+[impressions_lower]
+  count  : 246,745
+  mean   : 42,441.9907
+  min    : 0.0000
+  max    : 1,000,000.0000
+  std    : 131,841.7398
+  median : 3,000.0000
+
+[impressions_upper]
+  count  : 244,479
+  mean   : 39,945.3226
+  min    : 999.0000
+  max    : 999,999.0000
+  std    : 108,952.2737
+  median : 3,999.0000
+
+[impressions_midpoint]
+  count  : 246,745
+  mean   : 45,602.0214
+  min    : 499.5000
+  max    : 1,000,000.0000
+  std    : 136,790.7379
+  median : 3,499.5000
+
+[estimated_audience_size_lower]
+  count  : 246,166
+  mean   : 480,610.4954
+  min    : 100.0000
+  max    : 1,000,001.0000
+  std    : 447,305.7199
+  median : 100,001.0000
+
+[estimated_audience_size_upper]
+  count  : 146,020
+  mean   : 384,556.4649
+  min    : 1,000.0000
+  max    : 1,000,000.0000
+  std    : 326,817.7862
+  median : 500,000.0000
+
+[estimated_audience_size_midpoint]
+  count  : 246,166
+  mean   : 557,771.9879
+  min    : 550.0000
+  max    : 1,000,001.0000
+  std    : 409,455.7767
+  median : 300,000.5000
+
+==============================================================================
+NON-NUMERIC / CATEGORICAL COLUMN STATISTICS
+==============================================================================
+
+[page_id]
+  count       : 246,745
+  unique      : 4,475
+  mode        : page_id_24413227922  (freq 55,503)
+  top 5 values:
+        55,503  page_id_24413227922
+        23,988  page_id_153080620724
+        14,822  page_id_7860876103
+        10,461  page_id_255594894306221
+         9,851  page_id_167251659804799
+
+[page_name]
+  count       : 246,745
+  unique      : 4,546
+  mode        : Kamala Harris  (freq 55,503)
+  top 5 values:
+        55,503  Kamala Harris
+        23,988  Donald J. Trump
+        14,822  Joe Biden
+        10,461  The Daily Scroll
+         7,564  Kamala HQ
+
+[ad_id]
+  count       : 246,745
+  unique      : 246,745
+  mode        : 0ddb025b8544e2d58e6977ad417e742a52522b3e1fc1c9d...  (freq 1)
+  top 5 values:
+             1  0ddb025b8544e2d58e6977ad417e742a52522b3e1fc1c9d...
+             1  86229868e6bde3661724fe02da93504bb4fb5da8c2550d7...
+             1  07b5aefc27e872e971f793e49aac38496fa62e484f3928e...
+             1  c62978153c04116d88ead49379916855f2cb58bf788631f...
+             1  785e91ef18a5794565af03a6df4e7077fe1d915bfb34025...
+
+[ad_creation_time]
+  count       : 246,745
+  unique      : 547
+  mode        : 2024-10-27  (freq 8,619)
+  top 5 values:
+         8,619  2024-10-27
+         7,356  2024-10-28
+         6,414  2024-10-26
+         5,021  2024-10-23
+         4,769  2024-10-25
+
+[ad_delivery_start_time]
+  count       : 246,745
+  unique      : 558
+  mode        : 2024-10-28  (freq 10,089)
+  top 5 values:
+        10,089  2024-10-28
+         7,290  2024-10-27
+         6,793  2024-10-26
+         5,311  2024-10-25
+         4,598  2024-10-23
+
+[ad_delivery_stop_time]
+  count       : 244,586
+  unique      : 433
+  mode        : 2024-11-05  (freq 14,222)
+  top 5 values:
+        14,222  2024-11-05
+         5,169  2024-10-27
+         4,282  2024-10-26
+         3,793  2024-10-29
+         3,447  2024-10-28
+
+[bylines]
+  count       : 245,736
+  unique      : 3,786
+  mode        : HARRIS FOR PRESIDENT  (freq 49,788)
+  top 5 values:
+        49,788  HARRIS FOR PRESIDENT
+        32,612  HARRIS VICTORY FUND
+        15,539  BIDEN VICTORY FUND
+        15,112  DONALD J. TRUMP FOR PRESIDENT 2024, INC.
+         7,279  Trump National Committee JFC
+
+[currency]
+  count       : 246,745
+  unique      : 18
+  mode        : USD  (freq 246,599)
+  top 5 values:
+       246,599  USD
+            63  INR
+            17  GBP
+            11  EUR
+             8  PKR
+
+[estimated_audience_size]
+  count       : 246,166
+  unique      : 8
+  mode        : {'lower_bound': '1000001'}  (freq 100,146)
+  top 5 values:
+       100,146  {'lower_bound': '1000001'}
+        63,129  {'lower_bound': '100001', 'upper_bound': '500000'}
+        28,953  {'lower_bound': '10001', 'upper_bound': '50000'}
+        21,144  {'lower_bound': '500001', 'upper_bound': '10000...
+        19,089  {'lower_bound': '50001', 'upper_bound': '100000'}
+
+[impressions]
+  count       : 246,745
+  unique      : 39
+  mode        : {'lower_bound': '0', 'upper_bound': '999'}  (freq 80,822)
+  top 5 values:
+        80,822  {'lower_bound': '0', 'upper_bound': '999'}
+        21,780  {'lower_bound': '1000', 'upper_bound': '1999'}
+        13,956  {'lower_bound': '2000', 'upper_bound': '2999'}
+        13,672  {'lower_bound': '10000', 'upper_bound': '14999'}
+         9,940  {'lower_bound': '3000', 'upper_bound': '3999'}
+
+[spend]
+  count       : 246,745
+  unique      : 44
+  mode        : {'lower_bound': '0', 'upper_bound': '99'}  (freq 135,950)
+  top 5 values:
+       135,950  {'lower_bound': '0', 'upper_bound': '99'}
+        24,593  {'lower_bound': '100', 'upper_bound': '199'}
+        13,797  {'lower_bound': '200', 'upper_bound': '299'}
+         9,095  {'lower_bound': '300', 'upper_bound': '399'}
+         8,911  {'lower_bound': '1000', 'upper_bound': '1499'}
+
+[publisher_platforms]
+  count       : 246,745
+  unique      : 9
+  mode        : ['facebook', 'instagram']  (freq 214,434)
+  top 5 values:
+       214,434  ['facebook', 'instagram']
+        23,259  ['facebook']
+         8,395  ['instagram']
+           459  ['facebook', 'instagram', 'audience_network', '...
+            79  ['facebook', 'instagram', 'audience_network']
+
+[illuminating_scored_message]
+  count       : 246,745
+  unique      : 37,338
+  mode        : 9b2d5b4678781e53038e91ea5324530a03f27dc1d0e5f6c...  (freq 3,046)
+  top 5 values:
+         3,046  9b2d5b4678781e53038e91ea5324530a03f27dc1d0e5f6c...
+         2,926  9B2D5B4678781E53038E91EA5324530A03F27DC1D0E5F6C...
+           947  82459467ad44f717f2089911f5210cce1ff025dc0cee03b...
+           940  82459467AD44F717F2089911F5210CCE1FF025DC0CEE03B...
+           683  3b1d236346df93fd259a23d523f6deeed9b9939158b6f34...
+
+[illuminating_mentions]
+  count       : 246,745
+  unique      : 278
+  mode        : []  (freq 73,205)
+  top 5 values:
+        73,205  []
+        53,182  ['Donald Trump']
+        31,019  ['Kamala Harris']
+        14,580  ['President Trump']
+        14,059  ['Joe Biden']
+
+==============================================================================
+END OF REPORT
+==============================================================================
